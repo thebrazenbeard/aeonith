@@ -345,6 +345,8 @@ def main() -> int:
     raw = sys.stdin.buffer.read(MAX_INPUT_BYTES + 1)
     try:
         from aeonith.core import critique  # source package is separately installed
+import utils.transport
+import utils.session
     except ImportError:
         critique = None
     output = decode_and_invoke(raw, review=critique)
